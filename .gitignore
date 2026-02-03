@@ -1,0 +1,15 @@
+Backup/
+Results/
+Figures/
+Functions/paneldata/
+Tables/
+Data/
+*.pdf
+*.eps
+*.asv
+*.ini
+*.log
+*.fig
+*.mat
+*.tex
+
